@@ -354,10 +354,16 @@ footer .email { font-family: var(--display); font-size: 1.05rem; }
   <h2>What the app cannot do</h2>
   <p>Worth stating plainly, because these are the things people reasonably worry about on a
   device worn against the skin.</p>
-  <p>On Wear OS the app declares five permissions: internet access; the ability to read which
+  <p>On Wear OS the app declares eight permissions: internet access; the ability to read which
   network the watch is on, and to ask the platform for the watch's own wi-fi when the phone has
-  walked out of range; Google Play billing; and permission to post a notification, which is how a
-  goal alert reaches your wrist. That last one is asked for at the moment you switch alerts on,
+  walked out of range; Google Play billing; and permission to post a notification.</p>
+
+  <p>The other three are ones that Android's own background scheduler
+  adds so those checks can run: keeping the watch awake for the few seconds a check takes, restarting
+  the schedule after the watch reboots, and running a short background task.</p>
+
+  <p>The notification permission is how a quarter break or siren alert reaches your wrist.
+  It is asked for at the moment you switch alerts on,
   and it lets the app <em>send</em> you a notification. It does not let it read yours. On Apple
   Watch the app asks for none at all beyond making network requests and buying the unlock.</p>
   <p>It therefore has no ability to read any of the following.</p>
